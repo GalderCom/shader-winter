@@ -1,0 +1,21 @@
+Nocturn-vocyn - shader pack for Project Viewpoint (Project Zomboid)
+Copyright (c) 2026 vocyn. All rights reserved except as granted below.
+
+YOU MAY
+- Download and use the pack to play Project Zomboid.
+- Change the pack's files for your own use.
+- Take screenshots and record videos with it (a credit "Nocturn-vocyn by vocyn" is appreciated).
+- Share the pack with others (Discord servers, friends, mod sites) IF every time you share it you also post
+  the link to vocyn's Discord server next to it, and you keep this LICENSE.txt and the README.txt in the
+  pack unchanged.
+
+YOU MAY NOT, without vocyn's permission
+- Share the pack without the link to vocyn's Discord server.
+- Present the pack, or a changed version of it, as your own work or under another name.
+- Sell the pack or put it behind a paywall, donation reward or paid link.
+- Use its code in another shader pack or mod.
+
+Project Zomboid belongs to The Indie Stone and Project Viewpoint to its authors; neither is part of this pack.
+The moon picture in shaders/lib/nv_moon_tex.glsl is made from a NASA Apollo 11 photograph (public domain).
+
+The pack is provided "as is", without warranty of any kind.

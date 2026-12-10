@@ -1,0 +1,18 @@
+Nocturn-vocyn - how to install
+
+1. Close Project Zomboid.
+2. Open your Zomboid folder's "viewpoint-shaderpacks" folder:
+       C:\Users\<you>\Zomboid\viewpoint-shaderpacks
+3. Unzip this so the "nocturn-vocyn" FOLDER sits in there:
+       ...\viewpoint-shaderpacks\nocturn-vocyn\pack.properties   <- directly inside, no extra folder level
+   Do not leave it as a .zip, don't rename it, and make sure Windows did not call it "nocturn-vocyn (2)".
+4. Start the game and pick Nocturn-vocyn in Viewpoint's shader pack list (Rescan if needed).
+
+ANTI-ALIASING: Nocturn's "Anti-aliasing" setting offers Off (Nocturn's own FXAA, default), FXAA or SMAA.
+TAA and TAA+ are not offered - with them, trees, wires and other edges against the sky flicker. If you used
+Nocturn before build 49 and it still shows TAA+, set it to Off once.
+
+If it does not show up: make sure Project Viewpoint is up to date, look at the "Left out" list under the
+pack list after Rescan, and search Zomboid\console.txt for "nocturn" - both say why a pack was skipped.
+
+When you share the pack, post the link to vocyn's Discord next to it (see LICENSE.txt).
